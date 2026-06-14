@@ -100,13 +100,7 @@ with c3:
 
 compare = country2 != "\u2014 none \u2014"
 
-# ── Opening story ─────────────────────────────────────────────
-st.info(
-    "🔍 **Suggested story:** Germany has cut coal by nearly half since 2000 "
-    "— yet remains over 60% dependent on fossil fuels. "
-    "France, by contrast, runs largely on nuclear. "
-    "Toggle to **%** to compare structure rather than volume."
-)
+# ── (suggested story box removed) ──────────────────────────────
 
 # ── Energy sources ────────────────────────────────────────────
 SOURCES = [
